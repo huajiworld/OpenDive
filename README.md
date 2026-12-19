@@ -171,7 +171,7 @@ cargo build --release
 
 编译产物位于 `target\release\skydive-rs.exe`。
 
-推送格式为 `v*` 的 Git 标签（例如 `v0.1.0`）会触发 GitHub Actions：依次执行格式检查、Clippy、单元测试和 Windows Release 编译，并自动创建对应的 GitHub Release，将 `skydive-rs.exe` 作为附件上传。也可在 Actions 页面手动运行该工作流，并输入要构建和发布的现有标签。
+推送格式为 `v*` 的 Git 标签（例如 `v0.1.0`）会触发 GitHub Actions：依次执行格式检查、Clippy、单元测试和 Windows Release 编译，并自动创建对应的 GitHub Release，将 `skydive-rs.exe` 作为附件上传。也可在 Actions 页面手动运行该工作流，选择要构建的分支并输入发布标签；如果标签尚不存在，工作流会在该分支当前提交上创建标签和 Release。
 
 ---
 

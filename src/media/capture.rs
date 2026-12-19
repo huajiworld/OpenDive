@@ -632,7 +632,7 @@ fn save_bgr24_png_uncompressed(path: &str, bgr: &[u8], w: usize, h: usize) -> Re
     for y in 0..h {
         raw.push(0); // filter type 0
         let row = &bgr[y * stride..y * stride + w * 3];
-        for px in row.chunks_exact(3) {
+        for px in row.as_chunks::<3>().0 {
             raw.push(px[2]); // R
             raw.push(px[1]); // G
             raw.push(px[0]); // B
